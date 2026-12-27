@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>엘피지오 가맹 안내</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=Noto+Sans+KR:wght@300..700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+/* 디자인 기준: 흑백 크롬 + 파스텔 컬러블록 · 알약형 CTA · 모노 대문자 아이브로우 · 가는 굵기 단계 · 그림자 없음 */
+:root{
+  --ink:#000; --canvas:#fff; --soft:#f4f4f2; --hair:#d9d9d6; --hair2:#ececea;
+  --lime:#d8f27c; --lilac:#d3c8f7; --cream:#f6eed8; --mint:#c4ebdb; --pink:#f9d3e2; --coral:#ff9f87; --navy:#1d1c4d;
+  --f:'Inter','Noto Sans KR',system-ui,-apple-system,'SF Pro Display','Malgun Gothic',helvetica,sans-serif;
+  --m:'JetBrains Mono','SF Mono',menlo,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--canvas);color:var(--ink);font-family:var(--f);font-weight:330;font-size:18px;line-height:1.55;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:break-word;font-kerning:normal}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:340}
+h1{font-size:clamp(40px,7.4vw,86px);line-height:1.08;letter-spacing:-.045em}
+h2{font-size:clamp(32px,5vw,64px);line-height:1.12;letter-spacing:-.035em}
+h3{font-size:24px;line-height:1.4;font-weight:600;letter-spacing:-.01em}
+p{margin:0 0 14px}
+b,strong{font-weight:540}
+.w{max-width:1280px;margin:0 auto;padding:0 32px}
+.eb{font-family:var(--m);font-size:14px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;margin-bottom:20px}
+.lede{font-size:clamp(19px,2.2vw,26px);line-height:1.4;letter-spacing:-.015em;max-width:720px;margin-top:20px}
+.sec{padding:96px 0}
+.head{margin-bottom:56px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.blk .dk :focus-visible,.navy :focus-visible{outline-color:#fff}
+
+/* color blocks */
+.blk{border-radius:24px;padding:64px 48px;margin:0 auto}
+.lime{background:var(--lime)}.lilac{background:var(--lilac)}.cream{background:var(--cream)}.mint{background:var(--mint)}.coral{background:var(--coral)}
+.navy{background:var(--navy);color:#fff}
+.navy h2,.navy h3{color:#fff}
+@media(max-width:768px){.w{padding:0 20px}.blk{padding:48px 24px}.blkw{padding:0!important}.blk{border-radius:0}}
+
+/* buttons: pill */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;background:var(--ink);color:#fff;border:0;border-radius:50px;font:480 18px/1 var(--f);letter-spacing:-.01em;text-decoration:none;cursor:pointer}
+.btn:active{transform:scale(.98)}
+.btn.sec2{background:var(--canvas);color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.navy .btn{background:#fff;color:var(--ink)}
+.navy .btn.sec2{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px #fff}
+.btn.sm{min-height:40px;padding:0 20px;font-size:16px}
+.lnk{font-weight:480;text-decoration:none;border-bottom:1px solid currentColor}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:var(--canvas);border-bottom:1px solid var(--hair2)}
+.nb{display:flex;align-items:center;gap:20px;height:60px}
+.logo{font-weight:700;letter-spacing:.2em;font-size:17px;text-decoration:none}
+.nl{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nl::-webkit-scrollbar{display:none}
+.nl a{font-size:16px;text-decoration:none;padding:8px 12px;border-radius:50px;white-space:nowrap}
+.nl a:hover{background:var(--soft)}
+.nb .tel-n{font-weight:540;white-space:nowrap}
+@media(max-width:1000px){.nb .tel-n{display:none}}
+@media(max-width:700px){.nl{display:none}.nb .btn{margin-left:auto}}
+
+/* hero */
+.hero{padding:24px 0 72px}
+.heroBox{position:relative;border-radius:24px;overflow:hidden;min-height:min(86vh,820px);display:flex;align-items:flex-end;color:#fff;background:#3a3631}
+.heroBg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.heroBox::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.42) 45%,rgba(0,0,0,0) 75%),linear-gradient(0deg,rgba(0,0,0,.7) 0%,rgba(0,0,0,.35) 50%,rgba(0,0,0,.1) 85%)}
+.heroTx{text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.heroTx h1{font-weight:450}
+@media(max-width:768px){.heroBox::after{background:linear-gradient(0deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.6) 55%,rgba(0,0,0,.2) 90%)}}
+.heroTx{position:relative;z-index:1;padding:56px 48px;max-width:860px}
+.heroTx .eb{color:#fff}
+.heroTx h1{color:#fff}
+.heroTx .lede{margin:24px 0 32px;color:#fff;font-weight:400;max-width:640px}
+.heroTx .btn{text-shadow:none}
+.heroTx .btn{background:#fff;color:#000}
+.heroTx .btn.sec2{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px #fff}
+.heroTx :focus-visible{outline-color:#fff}
+.heroCap{position:absolute;z-index:1;top:24px;right:28px;font-family:var(--m);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#fff;opacity:.85}
+@media(max-width:768px){.hero{padding:0 0 48px}.heroW{padding:0!important}.heroBox{border-radius:0;min-height:88vh}.heroTx{padding:40px 20px}}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.marq{background:var(--ink);color:#fff;overflow:hidden;height:40px;display:flex;align-items:center}
+.marq div{display:flex;gap:56px;white-space:nowrap;padding-left:32px;font-size:15px;animation:mq 40s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marq div{animation:none}}
+
+/* cards */
+.grid{display:grid;gap:16px}
+.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:1fr 1fr}
+@media(max-width:1000px){.g4{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.g4,.g3,.g2{grid-template-columns:1fr}}
+.tile{background:var(--soft);border-radius:8px;padding:24px}
+.tile .eb{font-size:12px;margin-bottom:14px;letter-spacing:.07em}
+.tile h3{margin-bottom:10px}
+.tile p{font-size:16px;margin:0;font-weight:330}
+.tile .lnk{display:inline-block;margin-top:14px;font-size:16px}
+.tile .cimg{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;margin-bottom:16px;background:rgba(255,255,255,.08)}
+.navy .tile{background:rgba(255,255,255,.1)}
+.navy .tile b{display:block;font-size:34px;font-weight:340;letter-spacing:-.03em;margin-bottom:8px}
+.tile.hilite{background:var(--lime)}
+.tile.hilite b,.tile.hilite p{color:#000}
+.hTag{display:inline-block;font-family:var(--m);font-size:11px;letter-spacing:.06em;background:#000;color:#fff;padding:4px 10px;border-radius:50px;margin-bottom:12px}
+.logos{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.logos span{background:rgba(255,255,255,.14);padding:8px 16px;border-radius:50px;font-size:15px}
+.src{font-family:var(--m);font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-top:24px;opacity:.9}
+.flow{margin-top:48px}
+.flow ol{list-style:none;counter-reset:s;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.flow li{counter-increment:s;background:var(--soft);border-radius:8px;padding:18px 16px;font-size:16px;line-height:1.45}
+.flow li::before{content:counter(s,decimal-leading-zero);display:block;font-family:var(--m);font-size:12px;letter-spacing:.06em;margin-bottom:8px}
+
+/* support */
+.rows{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:260px 1fr;gap:8px 32px;padding:24px 0;border-bottom:1px solid var(--ink)}
+.row p{margin:0}
+.row small{display:block;margin-top:8px;font-family:var(--m);font-size:12px;letter-spacing:.05em;text-transform:uppercase}
+@media(max-width:700px){.row{grid-template-columns:1fr}}
+
+/* territory */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:32px}}
+.scale div{display:flex;justify-content:space-between;gap:16px;padding:20px 24px;margin-bottom:8px;background:var(--soft);border-radius:8px;font-size:18px}
+.scale b{font-weight:540}
+.fine{font-family:var(--m);font-size:12px;letter-spacing:.05em;text-transform:uppercase;margin-top:20px}
+
+/* calculator */
+.calc{display:grid;grid-template-columns:1fr 1.2fr;gap:16px}
+@media(max-width:860px){.calc{grid-template-columns:1fr}}
+.calc>div{background:var(--canvas);border-radius:24px;padding:36px 32px}
+.calc label{display:block;font-family:var(--m);font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.pn{display:flex;align-items:baseline;gap:10px;margin-bottom:20px}
+.pn output{font-size:84px;font-weight:340;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:#000;height:32px}
+.hint{font-size:15px;margin-top:8px}
+.tot{font-size:clamp(44px,6vw,72px);font-weight:340;letter-spacing:-.045em;line-height:1.05;font-variant-numeric:tabular-nums;margin:6px 0}
+table{width:100%;border-collapse:collapse;margin-top:20px;font-size:17px}
+td,th{padding:12px 0;border-bottom:1px solid var(--hair);text-align:left;font-weight:330}
+th{font-family:var(--m);font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:400}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:480}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px}
+.mini div{background:var(--canvas);border-radius:24px;padding:24px 28px}
+.mini small{font-family:var(--m);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.mini b{display:block;font-size:36px;font-weight:340;letter-spacing:-.035em;margin:6px 0 2px}
+.mini span{font-size:15px}
+.honest{margin-top:16px;background:var(--canvas);border-radius:24px;padding:24px 28px;font-size:17px}
+.lease{margin-top:20px}
+
+/* journey */
+.steps{list-style:none;margin:0;padding:0;counter-reset:j;border-top:1px solid var(--ink)}
+.steps li{display:grid;grid-template-columns:72px 120px 1fr;gap:12px 24px;padding:24px 0;border-bottom:1px solid var(--ink);align-items:baseline}
+.steps li::before{counter-increment:j;content:counter(j,decimal-leading-zero);font-family:var(--m);font-size:14px}
+.steps .d{font-family:var(--m);font-size:14px;letter-spacing:.05em}
+.steps b{display:block;font-size:24px;font-weight:540;letter-spacing:-.02em;margin-bottom:4px}
+.steps span.t{font-size:17px}
+@media(max-width:700px){.steps li{grid-template-columns:40px 1fr}.steps .d,.steps li>div{grid-column:2}}
+.note{margin-top:24px;background:var(--soft);border-radius:8px;padding:20px 24px;font-size:17px}
+
+/* faq */
+details{border-bottom:1px solid var(--hair)}
+details:first-of-type{border-top:1px solid var(--ink)}
+summary{cursor:pointer;padding:24px 0;font-size:24px;font-weight:540;letter-spacing:-.02em;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';font-weight:330;font-size:32px;line-height:1}
+details[open] summary::after{content:'−'}
+details p{padding:0 0 24px;margin:0;max-width:780px}
+
+/* contact */
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-bottom:48px}
+.opt{background:var(--canvas);border-radius:24px;padding:28px}
+.opt .eb{margin-bottom:10px;font-size:12px}
+.opt h3{margin-bottom:8px}
+.opt p{margin:0;font-size:17px}
+.tel{font-size:clamp(48px,10vw,120px);font-weight:340;letter-spacing:-.05em;line-height:1;margin:0 0 28px;font-variant-numeric:tabular-nums}
+/* lease */
+.leasebar{display:grid;grid-template-columns:1fr auto 1fr auto 1.2fr;gap:12px;align-items:stretch;margin-bottom:16px}
+.leasebar>div:not(.arr){background:var(--canvas);border-radius:24px;padding:24px 28px}
+.leasebar .hl{background:var(--ink)!important;color:#fff}
+.leasebar small{font-family:var(--m);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.leasebar b{display:block;font-size:34px;font-weight:340;letter-spacing:-.035em;margin:6px 0 2px}
+.leasebar span{font-size:15px}
+.leasebar .arr{display:flex;align-items:center;font-size:28px}
+@media(max-width:900px){.leasebar{grid-template-columns:1fr}.leasebar .arr{justify-content:center;transform:rotate(90deg);font-size:22px}}
+.seg{display:inline-flex;background:var(--soft);border-radius:50px;padding:4px;gap:4px}
+.seg button{border:0;background:transparent;border-radius:50px;padding:10px 20px;font:480 16px/1 var(--f);cursor:pointer;color:var(--ink)}
+.seg button[aria-checked=true]{background:var(--ink);color:#fff}
+/* model store */
+.model{background:var(--lime);color:#000;border-radius:24px;padding:40px;display:grid;grid-template-columns:1.3fr 1fr;gap:24px 40px;align-items:center;margin-bottom:16px}
+.mTag{display:inline-block;background:#000;color:#fff;font-family:var(--m);font-size:12px;letter-spacing:.06em;padding:6px 14px;border-radius:50px}
+.mBig{font-size:clamp(44px,6.4vw,80px);font-weight:340;letter-spacing:-.05em;line-height:1.05;margin:18px 0 10px;font-variant-numeric:tabular-nums}
+.mSub{font-family:var(--m);font-size:14px;letter-spacing:.04em;margin:0}
+.mR{display:grid;gap:8px}
+.mR div{background:rgba(255,255,255,.55);border-radius:12px;padding:14px 18px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.mR small{font-size:15px}
+.mR b{font-size:24px;font-weight:540;letter-spacing:-.02em}
+.mNote{grid-column:1/-1;margin:0;font-size:14px;border-top:1px solid rgba(0,0,0,.2);padding-top:14px}
+@media(max-width:860px){.model{grid-template-columns:1fr;padding:28px 24px}}
+/* lead form (floating) */
+.lead{position:fixed;z-index:30;right:20px;bottom:20px}
+.leadBtn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:50px;background:#000;color:#fff;font:540 17px/1 var(--f);cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.leadBtn::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lime)}
+.leadBox{display:none;width:340px;background:#fff;border-radius:24px;padding:24px;box-shadow:0 10px 40px rgba(0,0,0,.18);margin-bottom:12px;position:relative}
+.lead.open .leadBox{display:block}
+.lead.open .leadBtn{display:none}
+.leadBox h3{font-size:20px;margin-bottom:4px}
+.leadBox .sub{font-size:14px;margin:0 0 16px}
+.leadBox label{display:block;font-size:13px;font-weight:540;margin:10px 0 6px}
+.leadBox input[type=text],.leadBox input[type=tel]{width:100%;height:48px;border:1px solid var(--hair);border-radius:8px;padding:0 14px;font:400 16px var(--f)}
+.leadBox input:focus{outline:2px solid #000;outline-offset:1px}
+.agree{display:flex;gap:8px;align-items:flex-start;font-size:13px;margin:14px 0 6px;line-height:1.45}
+.agree input{width:18px;height:18px;margin:1px 0 0;flex:none;accent-color:#000}
+.leadBox details{font-size:12px;margin:0 0 14px;border:0}
+.leadBox details summary{font-size:12px;font-weight:400;padding:0;display:inline;text-decoration:underline}
+.leadBox details summary::after{content:none}
+.leadBox details p{padding:8px 0 0;font-size:12px}
+.leadBox .go{width:100%}
+.leadMsg{font-size:14px;margin:12px 0 0;min-height:20px}
+.leadMsg a{font-weight:540}
+.leadToggle{position:absolute;top:-12px;right:-12px;z-index:31;width:32px;height:32px;border-radius:50%;border:2px solid #fff;background:#000;color:#fff;font-size:18px;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.telRow{display:flex;align-items:center;gap:8px}
+.telPre{flex:none;height:48px;display:flex;align-items:center;padding:0 12px;border:1px solid var(--hair);border-radius:8px;background:var(--soft);font:540 16px var(--f);color:#000}
+.telRow input{flex:1;min-width:0}
+@media(max-width:560px){.lead{left:12px;right:12px;bottom:12px}.leadBtn{width:100%;justify-content:center}.leadBox{width:100%}}
+/* photos */
+.ph{display:block;width:100%;height:100%;object-fit:cover;border-radius:8px;background:var(--soft)}
+figure{margin:0}
+figcaption{font-family:var(--m);font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-top:10px}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.gal figure{grid-column:span 2}
+.gal figure.wide{grid-column:span 4}
+.gal figure.half{grid-column:span 3}
+.gal .ph{aspect-ratio:4/3}
+.gal figure.wide .ph{aspect-ratio:8/3}
+@media(max-width:900px){.gal{grid-template-columns:1fr 1fr}.gal figure,.gal figure.wide,.gal figure.half{grid-column:span 1}.gal figure.wide .ph{aspect-ratio:4/3;height:auto}}
+@media(max-width:560px){.gal{grid-template-columns:1fr}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;margin-top:32px}
+.pair .ph{aspect-ratio:3/2;border-radius:16px}
+@media(max-width:760px){.pair{grid-template-columns:1fr}}
+.flowimg{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.flowimg .ph{aspect-ratio:3/2}
+@media(max-width:640px){.flowimg{grid-template-columns:1fr}}
+.opts{grid-template-columns:1.6fr 1fr 1fr}
+@media(max-width:900px){.opts{grid-template-columns:1fr}}
+.opt.rec{background:var(--ink);color:#fff;padding:36px;position:relative;box-shadow:0 0 0 3px #fff}
+.opt.rec .tag{display:inline-block;background:var(--lime);color:#000;font-family:var(--m);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;border-radius:50px;margin-bottom:20px}
+.opt.rec h3{font-size:32px;font-weight:340;letter-spacing:-.03em;line-height:1.25;margin-bottom:12px}
+.opt.rec p{font-size:18px;opacity:.9}
+.opt.rec .btn{margin-top:24px;background:#fff;color:#000}
+footer{background:var(--ink);color:#fff;padding:64px 0;font-size:14px;line-height:1.9}
+footer .logo{display:block;font-size:40px;font-weight:340;letter-spacing:-.03em;margin-bottom:24px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="w nb">
+    <a class="logo" href="#top">LPHYSIO</a>
+    <div class="nl">
+      <a href="#why">브랜드</a><a href="#proof">신뢰</a><a href="#system">본사 시스템</a><a href="#support">지원</a><a href="#invest">투자 구조</a><a href="#journey">오픈 여정</a><a href="#faq">FAQ</a>
+    </div>
+    <span class="tel-n">1588-3744</span>
+    <a class="btn sm" href="#contact">가맹 상담</a>
+  </div>
+</nav>
+
+<div class="marq" aria-hidden="true"><div>
+  <span>LPG 엔더몰로지 한국 독점 공급</span><span>써마웨이브 일본·필리핀 수출</span><span>전년 동기 대비 매출 80% 성장</span><span>국내외 공식 거래처 1,000여 곳</span><span>직영 한남 · 청담 · 신사</span><span>롯데 · IBK · BMW VANTAGE 멤버십</span>
+  <span>LPG 엔더몰로지 한국 독점 공급</span><span>써마웨이브 일본·필리핀 수출</span><span>전년 동기 대비 매출 80% 성장</span><span>국내외 공식 거래처 1,000여 곳</span><span>직영 한남 · 청담 · 신사</span><span>롯데 · IBK · BMW VANTAGE 멤버십</span>
+</div></div>
+
+<header class="hero" id="top">
+  <div class="w heroW">
+    <div class="heroBox">
+      <img class="heroBg" src="img/hn-reception.jpg" alt="엘피지오 한남점 리셉션. 조약돌 질감의 흰 벽에 LPHYSIO 로고와 곡선형 데스크" width="2000" height="1334">
+      <div class="heroTx">
+        <div class="eb">LPHYSIO Franchise</div>
+        <h1>당신의 지역에<br>하나뿐인<br>웰니스 스튜디오</h1>
+        <p class="lede">장비를 만들고, 기준을 가르치고, 센터를 직접 운영하는 본사가 점주님과 같은 기준으로 시작합니다. 순환과 근막 이완을 중심으로, 고객이 본연의 컨디션을 되찾는 공간을 함께 만듭니다.</p>
+        <div class="cta-row">
+          <a class="btn" href="#contact">가맹 상담 시작하기</a>
+          <a class="btn sec2" href="#invest">내 평수로 비용 계산</a>
+        </div>
+      </div>
+      <span class="heroCap">Hannam · Reception</span>
+    </div>
+  </div>
+</header>
+
+<section class="sec" id="why" style="padding-top:48px">
+  <div class="w">
+    <div class="head">
+      <div class="eb">01 · Why LPHYSIO</div>
+      <h2>장비도, 교육도, 운영도<br>하나의 기준으로 이어집니다</h2>
+      <p class="lede">장비는 사 오고, 교육은 따로 받고, 운영은 혼자 만들어야 하는 창업이 많습니다. 엘피지오는 네 단계를 본사가 한 줄로 연결했습니다.</p>
+    </div>
+    <div class="grid g4">
+      <div class="tile"><div class="eb">Manufacture</div><h3>제조 · 수출</h3><p>써마웨이브·울펙트·테라프·모션베드 등 자체 브랜드 장비와 뉴트리션 제품을 만들고 해외에 수출합니다.</p></div>
+      <div class="tile"><div class="eb">Distribution</div><h3>유통</h3><p>프랑스 LPG그룹과의 독점 공급 계약으로 엔더몰로지를 피부과·에스테틱·호텔 스파에 공급합니다.</p></div>
+      <div class="tile"><div class="eb">Academy</div><h3>교육</h3><p>엘피지오 아카데미의 3레벨 커리큘럼으로 인력을 키우고 서비스 기준을 표준화합니다. 그 기준이 센터 운영에 그대로 이어집니다.</p></div>
+      <div class="tile"><div class="eb">Center</div><h3>웰니스센터</h3><p>제조·유통·교육의 기준을 한 공간에서 구현합니다. 직영 한남·청담·신사, 가맹 목동·프놈펜. 직영에서 운영 기준을 먼저 검증하고 가맹으로 넓힙니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="proof">
+  <div class="w blkw" style="padding:0 32px">
+    <div class="blk navy">
+      <div class="eb">02 · Track record</div>
+      <h2 style="margin-bottom:40px">이미 현장에서 쓰이고 있는<br>기준입니다</h2>
+      <div class="grid g4">
+        <div class="tile"><b>1986</b><p>프랑스 LPG그룹이 시작한 엔더몰로지. 엘피지오는 한국 독점 공급 계약을 맺고 있습니다.</p></div>
+        <div class="tile"><b>1,000여 곳</b><p>피부과·에스테틱·호텔 등 국내외 공식 거래처에 장비와 제품을 공급합니다.</p></div>
+        <div class="tile"><b>일본 · 필리핀</b><p>극초단파 기전의 써마웨이브를 일본 리츠비(1만여 네트워크), 필리핀 바이오에센스(40개 직영 클리닉)에 수출합니다.</p></div>
+        <div class="tile"><b>공공 · 호텔</b><p>태안해양치유센터에 웰니스 장비를 납품하고, 호텔·리조트와 웰니스 프로그램을 협업합니다.</p></div>
+        <div class="tile"><b>매출 80% 성장</b><p>창립 이후 매출이 꾸준히 늘어, 전년 동기 대비 80% 성장했습니다. (2025 IR 기준)</p></div>
+        <div class="tile hilite"><span class="hTag">가맹 모델점 실적</span><b>연 5억 9,301만 원</b><p>가맹 모델점 12개월 매출(2025.8.1~2026.7.31) · 20평 기준 월 평균 약 4,942만 원(평당 약 247만 원). 한 개 점포 실적이며 다른 점포 매출을 보장하지 않습니다.</p></div>
+      </div>
+      <div class="pair">
+        <img class="ph" src="img/lpg-partnership.jpg" alt="LPG 전문가용 제품 독점 공급 파트너십 체결식" loading="lazy">
+        <div>
+          <div class="eb">Exclusive partnership</div>
+          <h3 style="font-size:32px;font-weight:340;letter-spacing:-.03em;margin-bottom:12px">LPG 전문가용 제품<br>독점 공급 파트너십</h3>
+          <p>프랑스 LPG 본사와 직접 맺은 독점 공급 계약입니다. 가맹점은 본사를 통해 같은 장비와 전문가용 제품을 공급받습니다.</p>
+        </div>
+      </div>
+      <div class="eb" style="margin-top:56px">Collaboration</div>
+      <h3 style="font-size:28px;font-weight:340;letter-spacing:-.03em;margin:10px 0 24px">호텔·리조트가 먼저 협업을 제안한 브랜드입니다</h3>
+      <div class="grid g4">
+        <div class="tile"><img class="cimg" src="img/fourseasons.jpg" alt="LPHYSIO X Four Seasons 웰니스 클래스" loading="lazy"><b style="font-size:20px">포시즌스 호텔 서울</b><p>글로벌 웰니스데이 프로그램을 주관하고, 멤버십 라운지에 피지오티가 어메니티로 비치되어 있습니다.</p><a class="lnk" href="https://www.instagram.com/p/DR_KUKDE87L/" target="_blank" rel="noopener">자세히 보기 →</a></div>
+        <div class="tile"><img class="cimg" src="img/anto.jpg" alt="LPHYSIO X ANTO 웰니스 클래스" loading="lazy"><b style="font-size:20px">안토 리조트</b><p>북한산 안토 리조트 VIP 고객을 위한 테라피·티 클래스·요가 등 웰니스 클래스를 제공했습니다.</p><a class="lnk" href="https://www.instagram.com/p/DR4GZ8vEwCc/" target="_blank" rel="noopener">자세히 보기 →</a></div>
+        <div class="tile"><img class="cimg" src="img/parkroche.jpg" alt="LPHYSIO X Park Roche 웰니스 블렌딩 티 협업" loading="lazy"><b style="font-size:20px">파크로쉬 리조트</b><p>웰니스 블렌딩 티 4종을 공동 제작하며 리조트와 협업했습니다.</p><a class="lnk" href="https://www.instagram.com/p/DW8CdWnjukY/" target="_blank" rel="noopener">자세히 보기 →</a></div>
+        <div class="tile"><img class="cimg" src="img/aucalm.jpg" alt="LPHYSIO X LEEKAJA au calm wellness 스튜디오" loading="lazy"><b style="font-size:20px">이가자헤어비스</b><p>LEEKAJA × LPHYSIO, AI 두피진단과 테라피 케어를 결합한 웰니스 스튜디오가 정식 오픈했습니다.</p><a class="lnk" href="https://www.instagram.com/p/DSB_ribE5sJ/" target="_blank" rel="noopener">자세히 보기 →</a></div>
+      </div>
+      <div class="logos" aria-label="멤버십 제휴" style="margin-top:20px">
+        <span>롯데 에비뉴엘 멤버십</span><span>IBK기업은행 멤버십</span><span>BMW VANTAGE 멤버십</span><span>하나은행 클럽원 PB센터</span><span>서울클럽</span>
+      </div>
+
+      <div class="eb" style="margin-top:56px">Media</div>
+      <h3 style="font-size:28px;font-weight:340;letter-spacing:-.03em;margin:10px 0 24px">광고가 아니라, 다녀가신 분들이 증명합니다</h3>
+      <div class="grid g4">
+        <div class="tile"><img class="cimg" src="img/media-lpg.jpg" alt="LPG 전문가용 제품 독점 공급 파트너십 체결식" loading="lazy"><b style="font-size:20px">공식 매체 보도</b><p><a href="https://www.sedaily.com/NewsView/29OAE5MMDQ" target="_blank" rel="noopener">서울경제 · 한남 스튜디오 오픈</a><br><a href="https://www.ceojhn.com/news/articleView.html?idxno=10593" target="_blank" rel="noopener">CEO저널 · 대표 인터뷰</a></p></div>
+        <div class="tile"><img class="cimg" src="img/media-soyou.jpg" alt="소유 님 채널 영상 캡처" loading="lazy"><b style="font-size:20px">셀럽 채널에 소개된 엘피지오</b><p><a href="https://www.youtube.com/watch?t=693&v=ZInouWwad9w" target="_blank" rel="noopener">소유 님</a> · <a href="https://www.youtube.com/watch?t=841&v=ePuUq2trOtQ" target="_blank" rel="noopener">손연재 님</a> · <a href="https://www.youtube.com/watch?t=174&v=rdXK5PSNHpU" target="_blank" rel="noopener">박희선 님</a><br><span style="opacity:.75;font-size:14px">엘피지오가 만든 광고가 아니라, 이용하신 분들의 채널에서 소개된 영상입니다.</span></p></div>
+        <div class="tile"><img class="cimg" src="img/media-dayeon.jpg" alt="이다연 프로" loading="lazy"><b style="font-size:20px">운동선수의 선택</b><p><a href="https://www.youtube.com/watch?v=bxJFRyvsLQM" target="_blank" rel="noopener">이다연 프로</a> · <a href="https://www.youtube.com/watch?v=LaDzEIjFFRI" target="_blank" rel="noopener">최진호 프로</a><br><span style="opacity:.75;font-size:14px">몸 상태가 곧 성과인 선수들이 컨디셔닝 케어를 받습니다.</span></p></div>
+        <div class="tile"><img class="cimg" src="img/media-taean.jpg" alt="태안해양치유센터" loading="lazy"><b style="font-size:20px">공공기관의 선택</b><p><a href="https://v.daum.net/v/20251112215442724" target="_blank" rel="noopener">태안해양치유센터 납품</a><br><span style="opacity:.75;font-size:14px">장비를 직접 공급하는 본사가 품질 기준과 교육까지 책임집니다.</span></p></div>
+      </div>
+      <div class="src">자료: 엘피지오 IR 2025, 회사소개서, 브랜드 협업·미디어 아카이브</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="space">
+  <div class="w">
+    <div class="head">
+      <div class="eb">03 · Space</div>
+      <h2>직영점에서 먼저 검증한 공간이<br>가맹점의 기준이 됩니다</h2>
+      <p class="lede">리셉션, 라운지, 테라피룸, 피트니스까지. 한남·청담 직영점에서 운영하며 다듬은 동선과 분위기를 설계 기준으로 드립니다.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin:-8px 0 32px">
+        <a class="btn sec2" href="https://www.youtube.com/watch?v=y6GrvX4JPBQ" target="_blank" rel="noopener">한남점 영상 보기 ▶</a>
+        <a class="btn sec2" href="https://www.youtube.com/watch?v=KbWI4JZaN-s" target="_blank" rel="noopener">청담점 영상 보기 ▶</a>
+        <a class="btn sec2" href="https://www.youtube.com/watch?v=SIyFgUfLz-4" target="_blank" rel="noopener">가맹점(운정) 영상 보기 ▶</a>
+      </div>
+    </div>
+    <div class="gal">
+      <figure class="wide"><img class="ph" src="img/hn-entrance.jpg" alt="한남점 입구. 거울 벽과 파도 영상이 이어지는 진입 통로" loading="lazy"><figcaption>Hannam · Entrance</figcaption></figure>
+      <figure><img class="ph" src="img/hn-corridor.jpg" alt="한남점 테라피룸 복도" loading="lazy"><figcaption>Hannam · Corridor</figcaption></figure>
+      <figure class="half"><img class="ph" src="img/hn-lounge2.jpg" alt="한남점 라운지 소파와 LPG 장비 전시" loading="lazy"><figcaption>Hannam · Lounge</figcaption></figure>
+      <figure class="half"><img class="ph" src="img/hn-therapy.jpg" alt="한남점 테라피룸. LPHYSIO 침구가 놓인 베드와 LPG 장비" loading="lazy" style="object-position:50% 55%"><figcaption>Hannam · Therapy room</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="system" style="padding-top:0">
+  <div class="w">
+    <div class="head">
+      <div class="eb">04 · Headquarters system</div>
+      <h2>점주님이 처음부터 만들 필요가<br>없도록, 본사가 먼저 만들었습니다</h2>
+      <p class="lede">응대 순서와 멘트, 상담 기준, 교육 자료, 광고 문구 점검까지. 개점 첫날부터 쓸 수 있는 운영 도구를 갖추고 있습니다.</p>
+    </div>
+    <div class="grid g3">
+      <article class="tile"><div class="eb">Service manual</div><h3>서비스 매뉴얼</h3><p>워크인·유선·예약 고객 응대부터 테라피룸 진행, 후상담까지 순서와 응대 멘트를 정리했습니다. 지점이 달라도 같은 첫인상을 만듭니다.</p></article>
+      <article class="tile"><div class="eb">Consulting guide</div><h3>프로그램 상담 가이드</h3><p>장비와 프로그램을 고객에게 설명하는 기준 안내서입니다. 직원이 같은 언어로 상담하도록 돕는 반응형 가이드입니다.</p></article>
+      <article class="tile"><div class="eb">Academy</div><h3>웰니스 교육자료</h3><p>직원 전문성을 위한 웰니스 3분 지식과 교육자료를 꾸준히 갱신합니다. 신규 직원도 짧은 시간에 익힐 수 있습니다.</p></article>
+      <article class="tile"><div class="eb">Digital catalog</div><h3>디지털 카탈로그</h3><p>상담 현장에서 바로 보여주고 링크로 보낼 수 있는 프로그램 카탈로그. 외국인 고객용도 준비되어 있습니다.</p><a class="lnk" href="https://claude.ai/artifact/RU5zLcKtKYfGB8Fm8inoig" target="_blank" rel="noopener">카탈로그 보기</a></article>
+      <article class="tile"><div class="eb">Ad check</div><h3>광고 문구 점검기</h3><p>광고·홍보 문구를 넣으면 표현 수위를 점검해 줍니다. 콘텐츠를 올리기 전에 한 번 거를 수 있어 운영 부담이 줄어듭니다.</p></article>
+      <article class="tile"><div class="eb">Partnership</div><h3>제휴 · 멤버십 연계</h3><p>호텔·리조트·멤버십 제휴 제안서와 제휴처 리스트를 지점이 함께 활용합니다. 점주님이 혼자 개척하지 않아도 됩니다.</p><a class="lnk" href="https://claude.ai/artifact/C1t7pmncYZs9HqPvJPM8Mp" target="_blank" rel="noopener">파트너십 제안서</a></article>
+    </div>
+    <div class="flow">
+      <h3>처음 방문한 고객을 만나는 여섯 걸음</h3>
+      <ol>
+        <li>밝은 인사와 성함 확인, 실내화 안내</li>
+        <li>응접실에서 피지오티 차 한 잔으로 긴장 풀기</li>
+        <li>차트 작성과 컨디션·선호 확인</li>
+        <li>스튜디오 투어와 공간 설명</li>
+        <li>테라피룸에서 맞춤 프로그램 진행</li>
+        <li>후상담과 다음 방문 예약</li>
+      </ol>
+      <div class="flowimg">
+        <figure><img class="ph" src="img/cd-reception.jpg" alt="청담점 리셉션과 라운지" loading="lazy"><figcaption>01 · 맞이하기</figcaption></figure>
+        <figure><img class="ph" src="img/therapy.jpg" alt="테라피룸에서 LPG 엔더몰로지 장비로 관리하는 모습" loading="lazy"><figcaption>05 · 테라피룸</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="support">
+  <div class="w blkw" style="padding:0 32px">
+    <div class="blk cream">
+      <div class="eb">05 · Support</div>
+      <h2 style="margin-bottom:32px">개점 전에도, 개점 후에도<br>본사가 함께 움직입니다</h2>
+      <figure style="margin-bottom:40px"><img class="ph" src="img/education.jpg" alt="테라피스트가 장비와 손 기술로 관리하는 모습" loading="lazy" style="aspect-ratio:21/9;border-radius:16px"><figcaption>직영점과 같은 손기술과 장비 운용을 교육합니다</figcaption></figure>
+      <div class="rows">
+        <div class="row"><h3>개점 전 교육</h3><div><p>회사 소개, 제품·서비스, 전산시스템, 본사 규정을 이론과 실습으로 배웁니다. 기본 2인이 수료합니다.</p><small>정보공개서 Ⅷ · 가맹계약서 제10조</small></div></div>
+        <div class="row"><h3>개점 후 교육</h3><div><p>분기 1회 무상 교육으로 신제품·서비스와 고객 관계 관리, 영업 방침을 이어서 익힙니다.</p><small>정보공개서 Ⅳ-2, Ⅷ</small></div></div>
+        <div class="row"><h3>경영지도</h3><div><p>슈퍼바이저가 판촉, 신규 고객 창출, 점포·재고 관리, 회계까지 운영 전반을 지도합니다. 본사가 요청한 경영지도는 본사가 비용을 부담합니다.</p><small>정보공개서 Ⅶ-3 · 가맹계약서 제20조</small></div></div>
+        <div class="row"><h3>시설 개선 분담</h3><div><p>노후화 등으로 본사가 개선을 요구할 때 간판·인테리어 비용의 20%(확장·이전이 함께면 40%)를 본사가 분담합니다.</p><small>가맹계약서 제27조</small></div></div>
+        <div class="row"><h3>가맹점 모집 광고</h3><div><p>가맹점 모집 광고는 본사 비용으로 시행합니다. 공동 브랜드 광고비는 본사와 가맹점이 50%씩 나눕니다.</p><small>가맹계약서 제29조</small></div></div>
+        <div class="row"><h3>갱신 요구권</h3><div><p>계약기간은 5년이며, 최초 계약을 포함해 총 10년 범위에서 갱신을 요구할 수 있습니다.</p><small>가맹계약서 제6조</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="territory">
+  <div class="w split">
+    <div>
+      <div class="eb">06 · Territory</div>
+      <h2>한 지역에는<br>한 점포만 엽니다</h2>
+      <p class="lede">본사는 계약기간 중 점주님의 영업지역 안에 같은 업종의 직영점이나 가맹점을 정당한 사유 없이 열지 않습니다. 영업지역은 계약서에 지도로 표시합니다.</p>
+      <div class="fine">가맹계약서 제5조 · 정보공개서 Ⅴ-4 · 백화점·쇼핑몰·호텔 등 특수상권은 별도 영업지역</div>
+    </div>
+    <div class="scale">
+      <figure style="margin-bottom:16px"><img class="ph" src="img/cd-storefront.jpg" alt="엘피지오 청담점 외관 간판과 쇼윈도" loading="lazy" style="aspect-ratio:3/2"><figcaption>Cheongdam · Storefront</figcaption></figure>
+      <div><span>서울</span><b>동(행정구역)당 1개 점포</b></div>
+      <div><span>수도권</span><b>구(행정구역)당 1개 점포</b></div>
+      <div><span>광역시</span><b>구(행정구역)당 1개 점포</b></div>
+      <div><span>그 외 지역</span><b>시·군(행정구역)당 1개 점포</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="invest">
+  <div class="w blkw" style="padding:0 32px">
+    <div class="blk lime">
+      <div class="eb">07 · Investment</div>
+      <h2>장비는 리스로,<br>초기 자금 부담은 가볍게</h2>
+      <p class="lede" style="margin-bottom:32px">개점 비용에서 가장 큰 몫은 장비입니다. 기기와 초도물품을 36개월 리스로 나누면, 개점할 때 준비할 현금이 크게 줄어듭니다.</p>
+      <div class="leasebar">
+        <div><small>기기 5종 + 초도물품</small><b>1억 5,350만 원</b><span>개점 비용의 가장 큰 항목</span></div>
+        <div class="arr" aria-hidden="true">→</div>
+        <div><small>36개월 리스</small><b>나눠서 납부</b><span>신용도 평가 후 일부 또는 전부 가능</span></div>
+        <div class="arr" aria-hidden="true">→</div>
+        <div class="hl"><small>15평 기준 개점 시 현금</small><b>약 9,975만 원</b><span>일시 구매 시 약 2억 5,325만 원</span></div>
+      </div>
+      <div class="calc">
+        <div>
+          <label for="py">점포 규모</label>
+          <div class="pn"><output id="pyo" for="py">15</output><span style="font-size:22px">평 · <span id="m2">49.5</span>㎡</span></div>
+          <input id="py" type="range" min="15" max="60" step="1" value="15" aria-label="점포 평수">
+          <p class="hint">인테리어·간판은 평수에 따라 달라지고, 나머지는 고정 항목입니다.</p>
+          <div class="eb" style="margin:28px 0 12px">장비 구매 방식</div>
+          <div class="seg" role="radiogroup" aria-label="장비 구매 방식">
+            <button type="button" role="radio" aria-checked="true" data-m="lease">36개월 리스</button>
+            <button type="button" role="radio" aria-checked="false" data-m="buy">일시 구매</button>
+          </div>
+        </div>
+        <div>
+          <div class="eb" style="margin-bottom:6px;font-size:12px" id="totlab">리스 이용 시 개점 때 필요한 현금 · 부가세 포함</div>
+          <div class="tot"><span id="tot">291,750</span><span style="font-size:.3em"> 천원</span></div>
+          <div style="font-size:16px" id="eok"></div>
+          <table>
+            <tr><th>항목</th><th class="n">천원</th></tr>
+            <tr><td>가맹비 · 교육비 (교육비 2인)</td><td class="n">22,000</td></tr>
+            <tr><td>계약이행보증금 (종료 후 정산 반환)</td><td class="n">20,000</td></tr>
+            <tr><td>인테리어 (3.3㎡당 3,300천원)</td><td class="n" id="c-in">82,500</td></tr>
+            <tr><td>외부 간판·시트 (3.3㎡당 550천원)</td><td class="n" id="c-sg">13,750</td></tr>
+            <tr><td>체형·신체관리 기기 5종</td><td class="n" id="c-eq">130,500</td></tr>
+            <tr><td>초도물품</td><td class="n" id="c-in2">23,000</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="mini">
+        <div><small>월 로열티</small><b>매출의 3%</b><span>매출에 연동되는 정률 구조</span></div>
+        <div><small>가맹금</small><b>2,200만 원</b><span>가맹비 1,650 + 교육비 550 (부가세 포함)</span></div>
+        <div><small>계약기간</small><b>5년</b><span>최초 계약 포함 총 10년 범위 갱신 요구 가능</span></div>
+      </div>
+      <p class="lease">리스는 신용도 평가를 거쳐 진행하며, 월 리스료는 상담에서 개별로 안내드립니다. 인테리어와 간판은 리스 대상이 아니며, 본사 지정업체 또는 직접 시공 중에서 고르실 수 있습니다.</p>
+      <div class="honest"><b>매출과 수익은 보장되지 않습니다.</b> 앞에서 소개한 모델점 매출은 한 개 점포의 실적이며, 점포 위치와 규모, 운영 방식에 따라 달라집니다. 정보공개서상 가맹점 평균 매출은 아직 산정 전입니다. 상담 때 근거 자료와 함께 설명드리며, 인근 가맹점을 직접 방문해 확인하시길 권합니다. 별도공사(철거, 전기·가스 증설, 냉난방 등)는 위 금액에 없습니다.</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="journey">
+  <div class="w">
+    <div class="head">
+      <div class="eb">08 · Opening journey</div>
+      <h2>상담부터 오픈까지<br>평균 약 47일</h2>
+      <p class="lede">오픈일을 기준으로 거꾸로 센 평균 일정입니다. 협의와 시장 상황에 따라 늘어날 수 있습니다.</p>
+    </div>
+    <ol class="steps">
+      <li><span class="d">D-47</span><div><b>문의와 상담</b><span class="t">전화 또는 홈페이지로 문의하고 희망 지역을 알려 주시면 담당자가 안내합니다.</span></div></li>
+      <li><span class="d">D-46</span><div><b>정보공개서 제공</b><span class="t">본사 방문 상담과 함께 정보공개서, 가맹계약서, 인근 가맹점 현황을 받아 보실 수 있습니다. 제공일부터 14일이 지난 뒤 계약합니다. 변호사·가맹거래사 자문 시 7일입니다.</span></div></li>
+      <li><span class="d">D-30</span><div><b>계약 체결</b><span class="t">가맹금을 지정 예치기관에 예치합니다.</span></div></li>
+      <li><span class="d">D-29</span><div><b>점포 실측과 설계</b><span class="t">투자비를 산출하고 도면과 공사 일정을 확정합니다.</span></div></li>
+      <li><span class="d">D-25</span><div><b>인테리어·간판 공사</b><span class="t">약 20일. 본사가 설계 기준을 맞춰 드립니다.</span></div></li>
+      <li><span class="d">D-7</span><div><b>개점 전 교육</b><span class="t">이론과 실습으로 브랜드 기준과 운영 방식을 익힙니다.</span></div></li>
+      <li><span class="d">D-6</span><div><b>설비·물품 입고</b><span class="t">기기와 초도물품이 들어오고 점검을 마칩니다.</span></div></li>
+      <li><span class="d">D-DAY</span><div><b>오픈</b><span class="t">개점 점검과 승인을 거쳐 영업을 시작합니다.</span></div></li>
+    </ol>
+    <div class="note">정보공개서는 상담 첫 만남에서 드립니다. 읽고 비교할 시간은 충분히 가지셔도 됩니다.</div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="w">
+    <div class="head">
+      <div class="eb">09 · FAQ</div>
+      <h2>가장 먼저 궁금해하시는 것들</h2>
+    </div>
+    <details><summary>업계 경험이 없어도 가능한가요?</summary><p>점주 교육 기준에 특별한 제한은 없습니다. 만 20세 이상이고 피성년후견인·피한정후견인이 아니면 계약할 수 있고, 개점 전 교육을 수료하셔야 합니다.</p></details>
+    <details><summary>직접 매장에서 근무해야 하나요?</summary><p>직접 근무와 대체 인력에 제한은 없습니다. 다만 서비스 특성상 종업원은 2인 이상을 권장하며, 종업원은 만 18세 이상이어야 합니다. 본사 교육을 이수하지 않은 분은 관리자로 근무할 수 없습니다.</p></details>
+    <details><summary>인테리어를 직접 해도 되나요?</summary><p>본사 지정업체 시공과 직접 시공 중에서 고를 수 있습니다. 직접 시공 시 본사의 설계·감리 대가로 3.3㎡당 33만 원(부가세 포함)이 들고, 본사는 도면과 시방서를 제공합니다.</p></details>
+    <details><summary>가맹금을 나누어 낼 수 있나요?</summary><p>가맹금 분할납부는 운영하지 않습니다. 기기와 초도물품은 신용도 평가 후 일부 또는 전부를 36개월 리스로 진행할 수 있습니다.</p></details>
+    <details><summary>꼭 본사에서 사야 하는 품목이 있나요?</summary><p>체형·신체관리 기기와 화장품·소모품 56개 품목은 본사가 정한 필수 구입 품목입니다. 공급가격과 결정 기준은 계약서 별지에 적혀 있고, 가격이 바뀌려면 30일 전 서면 통보와 의견 청취를 거쳐야 합니다.</p></details>
+    <details><summary>중간에 그만두면 어떻게 되나요?</summary><p>90일 전에 통보하면 해지할 수 있고, 개점 후 경과 기간에 따라 월 로열티 기준의 위약금이 있습니다. 상담 때 구체적인 금액과 조건을 함께 계산해 드립니다.</p></details>
+    <details><summary>매출은 얼마나 나오나요?</summary><p>20평 가맹 모델점의 12개월(2025.8.1~2026.7.31) 매출은 약 5억 9,301만 원, 월 평균 약 4,942만 원입니다. 다만 한 개 점포의 실적이고, 본사는 매출과 수익을 약속드리지 않습니다. 상담 때 근거 자료와 함께 설명드리며, 모델점 방문도 도와드립니다.</p></details>
+  </div>
+</section>
+
+<section id="contact" style="padding-bottom:96px">
+  <div class="w blkw" style="padding:0 32px">
+    <div class="blk lilac">
+      <div class="eb">10 · Start</div>
+      <h2>부담 없는 첫 걸음부터<br>고르세요</h2>
+      <p class="lede" style="margin-bottom:40px">상담은 계약을 전제로 하지 않습니다. 가장 가벼운 방법부터 시작해 보세요.</p>
+      <div class="opts">
+        <div class="opt rec"><span class="tag">가장 먼저 추천</span><h3>직영점에서<br>먼저 경험하기</h3><p>한남·청담 센터에서 프로그램을 직접 경험해 보시고 브랜드가 만드는 분위기를 확인하세요. 점주가 되었을 때 고객이 느낄 경험을 먼저 느껴 보시는 것이 가장 정확한 판단 기준입니다.</p><a class="btn" href="tel:15883744">체험 예약 1588-3744</a></div>
+        <div class="opt"><div class="eb">Call</div><h3>전화로 가볍게 문의하기</h3><p>희망 지역과 궁금한 점을 알려 주시면 담당자가 비용과 일정을 안내합니다.</p></div>
+        <div class="opt"><div class="eb">Visit</div><h3>본사 방문 상담</h3><p>정보공개서와 계약서를 함께 보며 항목별로 설명을 듣고 질문하실 수 있습니다.</p></div>
+      </div>
+      <div class="tel">1588-3744</div>
+      <div class="cta-row">
+        <button class="btn" id="copy" type="button">대표번호 복사</button>
+        <a class="btn sec2" href="https://www.instagram.com/lphysiowellness/" target="_blank" rel="noopener">@lphysiowellness</a>
+      </div>
+      <p id="copied" style="margin:16px 0 0;font-size:16px;min-height:24px" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="w">
+    <span class="logo">LPHYSIO</span>
+    ㈜엘피지오웰니스 · 대표 신경민, 이윤재 · 사업자등록번호 212-87-02903<br>
+    부산광역시 남구 문현금융로 40, 제2층 제에이 222호 · 대표전화 1588-3744<br>
+    정보공개서 등록번호 20241689 · 이 페이지는 가맹 안내용 소개이며, 계약 내용은 정보공개서와 가맹계약서를 따릅니다.
+  </div>
+</footer>
+
+<div class="lead" id="lead">
+  <button type="button" class="leadToggle" id="leadToggle" aria-expanded="false" aria-controls="leadForm" aria-label="가맹 상담 신청 열기">+</button>
+  <form class="leadBox" id="leadForm" novalidate aria-label="가맹 상담 신청">
+    <h3>가맹 상담 신청</h3>
+    <p class="sub">이름과 연락처를 남겨 주시면 담당자가 연락드립니다.</p>
+    <label for="lName">이름</label>
+    <input id="lName" type="text" autocomplete="name" maxlength="20" required>
+    <label for="lTel">연락처</label>
+    <div class="telRow">
+      <span class="telPre" aria-hidden="true">010</span>
+      <input id="lTel" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="0000-0000" maxlength="9" aria-label="연락처 뒤 8자리" required>
+    </div>
+    <label for="lRegion">지역</label>
+    <input id="lRegion" type="text" placeholder="예: 서울 강남구" maxlength="30" required>
+    <div class="agree"><input id="lAgree" type="checkbox" required><label for="lAgree" style="margin:0;font-weight:330">개인정보 수집·이용에 동의합니다 (필수)</label></div>
+    <details><summary>자세히 보기</summary><p>수집 항목: 이름, 연락처, 지역 · 이용 목적: 가맹 상담 연락 · 보유 기간: 상담 목적 달성 후 파기. 동의하지 않으실 수 있으며, 이 경우 온라인 신청 대신 1588-3744로 문의하실 수 있습니다.</p></details>
+    <button class="btn go" type="submit">상담 신청하기</button>
+    <p class="leadMsg" id="leadMsg" role="status"></p>
+  </form>
+  <button class="leadBtn" id="leadBtn" type="button" aria-expanded="false" aria-controls="leadForm">가맹 상담 신청</button>
+</div>
+<iframe name="leadSink" id="leadSink" title="전송 처리" style="display:none" aria-hidden="true"></iframe>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var f=function(n){return Math.round(n).toLocaleString('ko-KR')};
+  var r=$('py'), mode='lease';
+  document.querySelectorAll('.seg button').forEach(function(btn){btn.addEventListener('click',function(){mode=btn.dataset.m;document.querySelectorAll('.seg button').forEach(function(x){x.setAttribute('aria-checked',x===btn?'true':'false')});calc()})});
+  function calc(){
+    var p=+r.value, inn=3300*p, sg=550*p;
+    var full=22000+20000+130500+23000+inn+sg, cash=full-130500-23000;
+    var t=mode==='lease'?cash:full;
+    $('pyo').textContent=p; $('m2').textContent=(p*3.3).toFixed(1);
+    $('c-in').textContent=f(inn); $('c-sg').textContent=f(sg); $('tot').textContent=f(t);
+    $('c-eq').textContent=mode==='lease'?'리스 (130,500)':'130,500'; $('c-in2').textContent=mode==='lease'?'리스 (23,000)':'23,000';
+    $('totlab').textContent=mode==='lease'?'리스 이용 시 개점 때 필요한 현금 · 부가세 포함':'일시 구매 시 개점 비용 · 부가세 포함';
+    $('eok').textContent=mode==='lease'?'약 '+(t/100000).toFixed(2)+'억 원 · 일시 구매 시 약 '+(full/100000).toFixed(2)+'억 원 · 임차료·별도공사·월 리스료 제외':'약 '+(t/100000).toFixed(2)+'억 원 · 임차료·별도공사 제외';
+  }
+  r.addEventListener('input',calc); calc();
+  var b=$('copy'),m=$('copied');
+  b.addEventListener('click',function(){
+    try{navigator.clipboard.writeText('1588-3744').then(function(){m.textContent='번호를 복사했습니다.'},function(){m.textContent='1588-3744로 전화해 주세요.'})}
+    catch(e){m.textContent='1588-3744로 전화해 주세요.'}
+  });
+})();
+/* 구글 설문 연결: 설문의 '미리 채워진 링크'에서 얻은 값으로 채우세요 */
+(function(){
+  var FORM={id:'1FAIpQLScaiEKzD9E8C6Z2JwB3LJFRabfq75vW0H1ONP3nGwy_gR2y-A', name:'entry.1049611127', tel:'entry.1333641137', region:'entry.165113934'};
+  var $=function(i){return document.getElementById(i)};
+  var box=$('lead'),btn=$('leadBtn'),tgl=$('leadToggle'),f=$('leadForm'),msg=$('leadMsg'),tel=$('lTel'),region=$('lRegion');
+  function toggle(o){
+    box.classList.toggle('open',o);
+    btn.setAttribute('aria-expanded',o?'true':'false');
+    tgl.setAttribute('aria-expanded',o?'true':'false');
+    tgl.textContent=o?'×':'+';
+    tgl.setAttribute('aria-label',o?'가맹 상담 신청 닫기':'가맹 상담 신청 열기');
+    if(o)$('lName').focus();else btn.focus()
+  }
+  btn.addEventListener('click',function(){toggle(true)});
+  tgl.addEventListener('click',function(){toggle(!box.classList.contains('open'))});
+  tel.addEventListener('input',function(){var d=tel.value.replace(/\D/g,'').slice(0,8);tel.value=d.length<5?d:d.slice(0,4)+'-'+d.slice(4)});
+  function link(n,t,g){return 'https://docs.google.com/forms/d/e/'+FORM.id+'/viewform?usp=pp_url&'+FORM.name+'='+encodeURIComponent(n)+'&'+FORM.tel+'='+encodeURIComponent(t)+'&'+FORM.region+'='+encodeURIComponent(g)}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=$('lName').value.trim(),d=tel.value.trim(),g=region.value.trim();
+    msg.textContent='';
+    if(!n){msg.textContent='이름을 입력해 주세요.';$('lName').focus();return}
+    if(!/^\d{4}-\d{4}$/.test(d)){msg.textContent='연락처 뒤 8자리를 입력해 주세요.';tel.focus();return}
+    if(!g){msg.textContent='지역을 입력해 주세요.';region.focus();return}
+    if(!$('lAgree').checked){msg.textContent='개인정보 수집·이용에 동의해 주세요.';return}
+    var t='010-'+d;
+    if(!FORM.id){msg.textContent='온라인 신청을 준비하고 있습니다. 1588-3744로 연락 주세요.';return}
+    var opened=null;
+    try{ opened = window.open(link(n,t,g), '_blank'); }catch(err){}
+    if(!opened){ msg.textContent='팝업이 차단되어 있습니다. 브라우저 팝업 차단을 해제한 뒤 다시 시도해 주시거나 1588-3744로 연락 주세요.'; return }
+    msg.textContent='신청이 접수되었습니다. 담당자가 곧 연락드리겠습니다.';
+    f.querySelector('.go').disabled=true;
+    setTimeout(function(){
+      toggle(false);
+      f.reset();
+      f.querySelector('.go').disabled=false;
+      msg.textContent='';
+    },900);
+  });
+})();
+</script>
+</body>
+</html>
