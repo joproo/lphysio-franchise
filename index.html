@@ -579,7 +579,6 @@ footer .logo{display:block;font-size:40px;font-weight:340;letter-spacing:-.03em;
   </form>
   <button class="leadBtn" id="leadBtn" type="button" aria-expanded="false" aria-controls="leadForm">가맹 상담 신청</button>
 </div>
-<iframe name="leadSink" id="leadSink" title="전송 처리" style="display:none" aria-hidden="true"></iframe>
 
 <script>
 (function(){
@@ -604,9 +603,9 @@ footer .logo{display:block;font-size:40px;font-weight:340;letter-spacing:-.03em;
     catch(e){m.textContent='1588-3744로 전화해 주세요.'}
   });
 })();
-/* 구글 설문 연결: 설문의 '미리 채워진 링크'에서 얻은 값으로 채우세요 */
+/* 가맹 상담 신청: Google Apps Script 웹앱으로 백그라운드 전송 (팝업/새 탭 없이 구글 시트에 바로 기록) */
 (function(){
-  var FORM={id:'1FAIpQLScaiEKzD9E8C6Z2JwB3LJFRabfq75vW0H1ONP3nGwy_gR2y-A', name:'entry.1049611127', tel:'entry.1333641137', region:'entry.165113934'};
+  var ENDPOINT='https://script.google.com/macros/s/AKfycbzdZQUeMfsOGAkbPuIsbRIzHMxE_yPAY5s7S-BmBprmJX1vsjVpybYH3tzBtd5CBLHhOg/exec';
   var $=function(i){return document.getElementById(i)};
   var box=$('lead'),btn=$('leadBtn'),tgl=$('leadToggle'),f=$('leadForm'),msg=$('leadMsg'),tel=$('lTel'),region=$('lRegion');
   function toggle(o){
@@ -620,7 +619,6 @@ footer .logo{display:block;font-size:40px;font-weight:340;letter-spacing:-.03em;
   btn.addEventListener('click',function(){toggle(true)});
   tgl.addEventListener('click',function(){toggle(!box.classList.contains('open'))});
   tel.addEventListener('input',function(){var d=tel.value.replace(/\D/g,'').slice(0,8);tel.value=d.length<5?d:d.slice(0,4)+'-'+d.slice(4)});
-  function link(n,t,g){return 'https://docs.google.com/forms/d/e/'+FORM.id+'/viewform?usp=pp_url&'+FORM.name+'='+encodeURIComponent(n)+'&'+FORM.tel+'='+encodeURIComponent(t)+'&'+FORM.region+'='+encodeURIComponent(g)}
   f.addEventListener('submit',function(e){
     e.preventDefault();
     var n=$('lName').value.trim(),d=tel.value.trim(),g=region.value.trim();
@@ -630,12 +628,14 @@ footer .logo{display:block;font-size:40px;font-weight:340;letter-spacing:-.03em;
     if(!g){msg.textContent='지역을 입력해 주세요.';region.focus();return}
     if(!$('lAgree').checked){msg.textContent='개인정보 수집·이용에 동의해 주세요.';return}
     var t='010-'+d;
-    if(!FORM.id){msg.textContent='온라인 신청을 준비하고 있습니다. 1588-3744로 연락 주세요.';return}
-    var opened=null;
-    try{ opened = window.open(link(n,t,g), '_blank'); }catch(err){}
-    if(!opened){ msg.textContent='팝업이 차단되어 있습니다. 브라우저 팝업 차단을 해제한 뒤 다시 시도해 주시거나 1588-3744로 연락 주세요.'; return }
-    msg.textContent='신청이 접수되었습니다. 담당자가 곧 연락드리겠습니다.';
     f.querySelector('.go').disabled=true;
+    fetch(ENDPOINT,{
+      method:'POST',
+      mode:'no-cors',
+      headers:{'Content-Type':'text/plain;charset=utf-8'},
+      body:JSON.stringify({name:n,tel:t,region:g})
+    }).catch(function(){});
+    msg.textContent='신청이 접수되었습니다. 담당자가 곧 연락드리겠습니다.';
     setTimeout(function(){
       toggle(false);
       f.reset();
