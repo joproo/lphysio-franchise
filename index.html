@@ -304,7 +304,7 @@ footer .logo{display:block;font-size:40px;font-weight:340;letter-spacing:-.03em;
       <div class="tile"><div class="eb">Manufacture</div><h3>제조 · 수출</h3><p>써마웨이브·울펙트·테라프·모션베드 등 자체 브랜드 장비와 뉴트리션 제품을 만들고 해외에 수출합니다.</p></div>
       <div class="tile"><div class="eb">Distribution</div><h3>유통</h3><p>프랑스 LPG그룹과의 독점 공급 계약으로 엔더몰로지를 피부과·에스테틱·호텔 스파에 공급합니다.</p></div>
       <div class="tile"><div class="eb">Academy</div><h3>교육</h3><p>엘피지오 아카데미의 3레벨 커리큘럼으로 인력을 키우고 서비스 기준을 표준화합니다. 그 기준이 센터 운영에 그대로 이어집니다.</p></div>
-      <div class="tile"><div class="eb">Center</div><h3>웰니스센터</h3><p>제조·유통·교육의 기준을 한 공간에서 구현합니다. 직영 한남·청담, 가맹 목동·프놈펜. 직영에서 운영 기준을 먼저 검증하고 가맹으로 넓힙니다.</p></div>
+      <div class="tile"><div class="eb">Center</div><h3>웰니스센터</h3><p>제조·유통·교육의 기준을 한 공간에서 구현합니다. 직영 한남·청담, 가맹 목동·운정·판교·프놈펜. 직영에서 운영 기준을 먼저 검증하고 가맹으로 넓힙니다.</p></div>
     </div>
   </div>
 </section>
@@ -464,11 +464,11 @@ footer .logo{display:block;font-size:40px;font-weight:340;letter-spacing:-.03em;
       <h2>장비는 리스로,<br>초기 자금 부담은 가볍게</h2>
       <p class="lede" style="margin-bottom:32px">개점 비용에서 가장 큰 몫은 장비입니다. 기기와 초도물품을 36개월 리스로 나누면, 개점할 때 준비할 현금이 크게 줄어듭니다.</p>
       <div class="leasebar">
-        <div><small>기기 5종 + 초도물품</small><b>1억 5,350만 원</b><span>개점 비용의 가장 큰 항목</span></div>
+        <div><small>기기 5종 + 초도물품</small><b>1억 3,163만 원</b><span>개점 비용의 가장 큰 항목</span></div>
         <div class="arr" aria-hidden="true">→</div>
         <div><small>36개월 리스</small><b>나눠서 납부</b><span>신용도 평가 후 일부 또는 전부 가능</span></div>
         <div class="arr" aria-hidden="true">→</div>
-        <div class="hl"><small>15평 기준 개점 시 현금</small><b>약 9,975만 원</b><span>일시 구매 시 약 2억 5,325만 원</span></div>
+        <div class="hl"><small>15평 기준 개점 시 현금</small><b>약 9,975만 원</b><span>일시 구매 시 약 2억 3,138만 원</span></div>
       </div>
       <div class="calc">
         <div>
@@ -492,7 +492,7 @@ footer .logo{display:block;font-size:40px;font-weight:340;letter-spacing:-.03em;
             <tr><td>계약이행보증금 (종료 후 정산 반환)</td><td class="n">20,000</td></tr>
             <tr><td>인테리어 (3.3㎡당 3,300천원)</td><td class="n" id="c-in">82,500</td></tr>
             <tr><td>외부 간판·시트 (3.3㎡당 550천원)</td><td class="n" id="c-sg">13,750</td></tr>
-            <tr><td>체형·신체관리 기기 5종</td><td class="n" id="c-eq">130,500</td></tr>
+            <tr><td>체형·신체관리 기기 5종</td><td class="n" id="c-eq">108,630</td></tr>
             <tr><td>초도물품</td><td class="n" id="c-in2">23,000</td></tr>
           </table>
         </div>
@@ -605,11 +605,11 @@ footer .logo{display:block;font-size:40px;font-weight:340;letter-spacing:-.03em;
   document.querySelectorAll('.seg button').forEach(function(btn){btn.addEventListener('click',function(){mode=btn.dataset.m;document.querySelectorAll('.seg button').forEach(function(x){x.setAttribute('aria-checked',x===btn?'true':'false')});calc()})});
   function calc(){
     var p=+r.value, inn=3300*p, sg=550*p;
-    var full=22000+20000+130500+23000+inn+sg, cash=full-130500-23000;
+    var full=22000+20000+108630+23000+inn+sg, cash=full-108630-23000;
     var t=mode==='lease'?cash:full;
     $('pyo').textContent=p; $('m2').textContent=(p*3.3).toFixed(1);
     $('c-in').textContent=f(inn); $('c-sg').textContent=f(sg); $('tot').textContent=f(t);
-    $('c-eq').textContent=mode==='lease'?'리스 (130,500)':'130,500'; $('c-in2').textContent=mode==='lease'?'리스 (23,000)':'23,000';
+    $('c-eq').textContent=mode==='lease'?'리스 (108,630)':'108,630'; $('c-in2').textContent=mode==='lease'?'리스 (23,000)':'23,000';
     $('totlab').textContent=mode==='lease'?'리스 이용 시 개점 때 필요한 현금 · 부가세 포함':'일시 구매 시 개점 비용 · 부가세 포함';
     $('eok').textContent=mode==='lease'?'약 '+(t/100000).toFixed(2)+'억 원 · 일시 구매 시 약 '+(full/100000).toFixed(2)+'억 원 · 임차료·별도공사·월 리스료 제외':'약 '+(t/100000).toFixed(2)+'억 원 · 임차료·별도공사 제외';
   }
